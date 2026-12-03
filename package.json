@@ -1,0 +1,25 @@
+{
+  "name": "portfolio-overlap",
+  "version": "1.0.0",
+  "type":"module",
+  "description": "git",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/EvanO3/Portfolio-Overlap-Analyzer.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/EvanO3/Portfolio-Overlap-Analyzer/issues"
+  },
+  "homepage": "https://github.com/EvanO3/Portfolio-Overlap-Analyzer#readme",
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "typescript": "^7.0.2"
+  }
+}
