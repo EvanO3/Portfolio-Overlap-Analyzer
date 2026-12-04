@@ -1,0 +1,28 @@
+
+
+[
+    {
+    "ticker":"NVDA",
+    "value":40,
+    "type":"stock"
+    },
+
+    {
+    "ticker":"CHPS.TO",
+    "value":100,
+    "type":"etf"
+    },
+
+{
+    "ticker":"XEQT.TO",
+    "value":100,
+    "type":"etf"
+    }
+
+
+
+
+]
+
+
+
