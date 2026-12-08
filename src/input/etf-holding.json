@@ -1,0 +1,11 @@
+{
+  "CHPS.TO": {
+    "holdings": { "NVDA": 30, "INTC": 5, "AMD": 5 },
+    "date": "2026-11-20"
+  },
+
+  "XEQT.TO": {
+    "holdings": { "NVDA": 10, "INTC": 10, "AMZN": 5 },
+    "date": "2026-11-23"
+  }
+}
