@@ -1,4 +1,4 @@
-import {isPosition} from "../validation/positionValidaion.js"
+import {isPosition, isEtfStorageData} from "../validation/positionValidaion.js"
 
 const stock ={ ticker: "NVDA", value: 1, type: "stock" }
 const etf ={ ticker: "NVDA", value: 1, type: "etf" }
@@ -11,12 +11,35 @@ const stock4 ={ ticker: "NVDA", value: "40", type: "stock" }
 const stock5 ={ ticker: "NVDA", value: 0.5, type: "stock" }
 const stock6 ={ ticker: "NVDA", value: -5, type: "stock" }
 
-console.log("Valid stock: "+isPosition(stock))
-console.log("Valid ETF:" +isPosition(etf))
 
-console.log("Missing Value:"+isPosition(stock2))
-console.log("Type is Bond:"+isPosition(stock3))
-console.log("Null Input: "+isPosition(null))
-console.log("Value is 40" +isPosition(stock4))
-console.log("Value is 0.5:"+isPosition(stock5))
-console.log("Value is -5:"+isPosition(stock6))
+const etfData1=  {"XEQT.TO": {
+    "holdings": { "NVDA": 10, "INTC": 10, "AMZN": 5 },
+    "date": "2026-11-23"
+  }}
+
+const etfData2={"CHPS.TO" : 40}
+
+
+const etfData3=  {"XEQT.TO": {
+    "holdings": { "NVDA": 10, "INTC": 10, "AMZN": 5 },
+    "date": "2026-13-01"
+  }}
+
+  const eftData4 ={"": {
+    "holdings": { "NVDA": 10, "INTC": 10, "AMZN": 5 },
+    "date": "2026-13-01"
+  }}
+
+
+
+  const eftData5 ={"": {
+    "holdings": { },
+    "date": "2026-13-01"
+  }}
+console.log('Real ETF data:' + isEtfStorageData(etfData1))
+console.log('{"CHPS.TO":42} ' + isEtfStorageData(etfData2))
+console.log("Empty holding: {} " + isEtfStorageData(eftData5))
+console.log("weight:150: " + isEtfStorageData({"CHPS.TO" : 150}))
+console.log("2026-13-01: " + isEtfStorageData(etfData3))
+console.log("{:{valid data}}: " + isEtfStorageData(eftData4))
+console.log("{} : " + isEtfStorageData({}))
